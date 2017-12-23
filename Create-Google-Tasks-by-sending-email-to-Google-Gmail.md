@@ -6,7 +6,7 @@ The script will parse that email based on a Gmail label assigned by a filter, an
 **Instructions**:
 
 1. Create two new Gmail labels - **newtask** and **newtaskdone**.
-<br>
+
 ![alt text](https://lh6.googleusercontent.com/-abEIVmCyT3U/Uy3KsB_pQgI/AAAAAAAAgPQ/gRw2g4QbQ0Y/w212-h83-no/create_new_label1.jpg "Create New Label")
 ![alt text](https://lh3.googleusercontent.com/-7dawxv5BAeg/Uy3KskTyeHI/AAAAAAAAgPU/ubH1qXjVnbM/w645-h289-no/create_new_label2.jpg "New Label")
 
